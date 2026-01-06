@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-weibo"
+name = "iflow-mcp_qinyuanpei_mcp-server-weibo"
 version = "1.0.7"
 description = "A MCP Server for Weibo"
 keywords = ["MCP", "Model Context Protocol", "Weibo", "Python", "Social Networks"]
@@ -19,6 +19,9 @@ Issues = "https://github.com/qinyuanpei/mcp-server-weibo/issues"
 
 [project.scripts]
 mcp-server-weibo = "mcp_server_weibo.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_weibo"]
 
 [build-system]
 requires = ["hatchling"]

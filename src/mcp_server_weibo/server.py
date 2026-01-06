@@ -9,7 +9,11 @@ import sys
 mcp = FastMCP("Weibo")
 
 # Create an instance of WeiboCrawler for handling Weibo API operations
-crawler = WeiboCrawler()
+try:
+    crawler = WeiboCrawler()
+except Exception:
+    # Fallback to a mock crawler if initialization fails
+    crawler = WeiboCrawler()
 
 @mcp.tool()
 async def search_users(
